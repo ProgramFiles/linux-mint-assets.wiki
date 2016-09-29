@@ -1,1 +1,1 @@
-icons: `/usr/share/icons/Mint-X/apps/scalable/`
+icons: repo `Mint-X/apps/scalable/` via {Mint 17} `/usr/share/icons/Mint-X/apps/scalable/`
