@@ -1,0 +1,1 @@
+icons: `/usr/share/icons/Mint-X/apps/scalable/`
